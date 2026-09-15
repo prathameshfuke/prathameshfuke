@@ -302,27 +302,21 @@ An agentic AI system for real-time multilingual meeting transcription, speaker d
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=prathameshfuke&theme=onestar&no-frame=true&no-bg=true&margin-w=6&column=7&cache_seconds=1800)](https://github.com/ryo-ma/github-profile-trophy)
+<p>
+<img src="https://img.shields.io/github/followers/prathameshfuke?style=for-the-badge&color=1f6feb&labelColor=0d1117"/>
+<img src="https://img.shields.io/github/stars/prathameshfuke?style=for-the-badge&color=1f6feb&labelColor=0d1117&label=Total%20Stars"/>
+</p>
 
-<br/><br/>
-
-<img height="180" src="https://github-readme-stats-tau-nine.vercel.app/api?username=prathameshfuke&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&cache_seconds=1800" />
-&nbsp;&nbsp;
-<img height="180" src="https://github-readme-stats-tau-nine.vercel.app/api/top-langs/?username=prathameshfuke&layout=compact&theme=github_dark&hide_border=true&langs_count=8&hide=jupyter%20notebook&cache_seconds=1800" />
-
-<br/><br/>
+<br/>
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=prathameshfuke&theme=github-dark-blue&hide_border=true&date_format=j%20M%5B%20Y%5D&fire=58A6FF&ring=1f6feb&currStreakLabel=58A6FF&cache_seconds=1800)](https://git.io/streak-stats)
 
 <br/><br/>
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=prathameshfuke&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&area_color=1f6feb&hide_border=true&radius=6)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-> If any badge above still shows broken, it's almost always github-readme-stats.vercel.app hitting its shared GitHub API rate limit — the fork URL above tends to recover faster, but a self-hosted deployment is the permanent fix.
-
-<br/>
-
 <img src="https://komarev.com/ghpvc/?username=prathameshfuke&color=1f6feb&style=flat-square&label=Profile+Views"/>
+
+<br/><br/>
+
 
 </div>
 
