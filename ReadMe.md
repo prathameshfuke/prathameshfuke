@@ -1,352 +1,101 @@
 <div align="center">
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:0d1117&height=120&section=header" width="100%"/>
 
-<h1>Prathamesh Fuke</h1>
-<h3>Founder, Nelviq &nbsp;·&nbsp; AI Engineer &nbsp;·&nbsp; LLM Systems &nbsp;·&nbsp; Quant Finance</h3>
+# Prathamesh Fuke
 
-<p>
-<a href="https://linkedin.com/in/prathamesh-fuke-094642282"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:prathameshfuke@icloud.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://codeforces.com/profile/shuracodes"><img src="https://img.shields.io/badge/Codeforces_Specialist-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/></a>
-<a href="https://argus-ten-topaz.vercel.app"><img src="https://img.shields.io/badge/ARGUS_Live-6E40C9?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://agewell-pi.vercel.app"><img src="https://img.shields.io/badge/AgeWell_Live-00C7B7?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://scoresight.streamlit.app"><img src="https://img.shields.io/badge/ScoreSight_Live-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/></a>
-<a href="https://prathameshfukeresume.netlify.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white"/></a>
-</p>
+**AI Engineer · LLM and Agent Systems · Full Stack · Pune, India**
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Founder+%40+Nelviq+%7C+GenAI+Engineer+%40+AIGenity;Agentic+AI+for+high-stakes+moments+%E2%80%94+where+errors+cost+lives;ARGUS+%7C+AgeWell+%7C+Hybrid+RAG+%7C+LangGraph+in+production;CGPA+9.56+%7C+Rank+1+%7C+Amazon+MLSS+2026+Scholar;Anthropic+MCP+Certified+%7C+Open+to+AI%2FML+Research+Internships" alt="Typing SVG"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/prathamesh-fuke-094642282)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prathameshfuke@icloud.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white)](https://prathameshfukeresume.netlify.app)
+[![Codeforces](https://img.shields.io/badge/Codeforces_Specialist-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/shuracodes)
+
+![Terminal](output.gif)
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## About
 
-```python
-prathamesh = {
-    "role"        : "Founder @ Nelviq (Forward Deployed Engineer)  |  GenAI Engineer @ AIGenity",
-    "education"   : "B.E. Electronics & Telecomm. (Hons. Data Science) — CGPA 9.56 / 10.0 · Top 0.1%",
-    "university"  : "MMCOE, Savitribai Phule Pune University",
-    "cgpa_trail"  : {"Sem1": 9.59, "Sem2": 9.50, "Sem3": 8.86, "Sem4": 10.00, "Sem5": 9.43, "Sem6": 10.00},
-    "rank"        : "Rank 1 — Two Consecutive Academic Years · Top 3 All Semesters",
-    "building"    : [
-        "Nelviq — Agentic AI for high-stakes healthcare & institutional workflows",
-        "AgeWell — IoT + AI elder care platform (medication, diagnostics, emergency response)",
-        "SAHA — Agentic meeting intelligence platform",
-    ],
-    "focus"       : ["Agentic AI systems", "Hybrid RAG pipelines",
-                     "LLM fine-tuning & quantization", "Execution-aware ML for quant finance"],
-    "interests"   : ["Quantitative Finance & Market Microstructure",
-                     "Game Theory & Computational Social Choice",
-                     "LLM Research — Reasoning, Hallucination, RLHF",
-                     "Behavioural AI & Preference Learning"],
-    "cp"          : "Codeforces Specialist (@shuracodes)",
-    "scholar"     : "Amazon ML Summer School 2026 — selected from 1.34L+ applicants",
-    "certified"   : ["Anthropic AI Fluency", "Anthropic MCP (Model Context Protocol)",
-                     "Oracle Cloud AI Foundations", "Google Cloud 47 Badges"],
-    "open_to"     : "AI/ML Research Internships — Pune / Remote",
-    "contact"     : "prathameshfuke@icloud.com · +91-7249371213"
-}
-```
+Pre-final year B.E. student in Electronics and Telecommunication (Honours in Data Science) in Pune, CGPA 9.56/10, Rank 1 for two consecutive academic years. I build agentic AI systems, hybrid RAG pipelines and full stack products, and most of what is listed below is deployed and live. Amazon ML Summer School 2026 trainee (selected from 1.34L+ applicants).
 
 ---
 
-## 🏢 Nelviq — What We're Building
+## Experience
 
-> **The most critical moments in healthcare and operations are exactly where humans are most likely to drop the ball. Nelviq automates the load they shouldn't be carrying.**
+**Full Stack Developer Intern, VenXR** `Pune`
+Built an internal product analytics platform: a Python and PostgreSQL backend service with a React and TypeScript admin dashboard, verified against independent queries. Also working on governance and quality-control features for an AI ad-management assistant.
 
-Nelviq is an early-stage AI startup based in Pune, India. We build agentic AI systems for high-stakes moments — where human error has real consequences.
+**Forward Deployed Engineer, Nelviq** `Aug 2025 - Sep 2026 · Pune`
+Shipped and deployed two AI products for high-stakes settings: [AgeWell](https://agewell-pi.vercel.app), an IoT and LLM eldercare platform with a Government of India patent application, and SAHA, an agentic meeting intelligence platform with multilingual ASR on multi-GPU inference.
 
-### 🩺 [AgeWell](https://agewell-pi.vercel.app) — Elder Care Platform
-An IoT + AI platform combining **hardware medication dispensing** with an LLM-powered health assistant, caregiver coordination, and multi-channel emergency alerting. Government of India patent filed (App. No. 202621035936).
+**Generative AI Engineer Intern, AIGenity** (formerly Datasmith AI) `Feb 2026 - Jun 2026 · Pune`
+Architected a hybrid RAG pipeline (BM25 + FAISS via LangChain) for government tender PDFs, cutting review time from 4+ hours to under 3 minutes with GGUF-quantized LLaMA on CPU. Built multi-turn LangGraph agents served through FastAPI, PostgreSQL and Redis, evaluated with RAGAS.
 
-`React + Vite` `Flask` `Supabase (PostgreSQL)` `Groq` `Gemini` `ESP32` `MQTT` `WhatsApp Alerts`
+**AI/ML Intern, Infosys Springboard** `Oct 2025 - Dec 2025 · Remote`
+Team Lead of 5. Built [ScoreSight](https://scoresight.streamlit.app), an EPL outcome predictor reaching 97.2% accuracy and R² = 0.977, with SHAP interpretability and MLflow-tracked experiments.
 
-### 🤖 SAHA — Agentic Meeting Intelligence Platform
-An agentic AI system for real-time multilingual meeting transcription, speaker diarisation, semantic search, and automated minutes generation.
+**Agentic AI Intern, Multiverz** `Nov 2025 - Dec 2025 · Remote`
+Designed AgentBoard, a 4-agent advisory platform on LangGraph and CrewAI for a Sri Lankan listed company, delivering board-ready insights in under 30 minutes.
 
-`Multi-GPU Inference (PyTorch DDP)` `Sarvam AI Saaras v3 ASR` `LLM Summarisation`
-
----
-
-## 💼 Work Experience
-
-### ⚙️ Generative AI Engineer — [AIGenity](#) `Feb 2026 – Jun 2026 · Hybrid, Pune`
-*(formerly Datasmith AI during the internship period)*
-- Architected a production-grade **hybrid RAG pipeline** (BM25 sparse + FAISS dense via LangChain) for automated extraction from complex government tender documents — review time: **4+ hours to under 3 minutes**
-- Fine-tuned and quantized open-source LLMs (**LLaMA, Mistral**) using **GGUF** formats, enabling zero-cost CPU inference with no GPU infrastructure
-- Designed **multi-turn agentic workflows** using LangGraph with tool-calling agents, persistent memory, and structured JSON output; evaluated end-to-end with **RAGAS** metrics
-- Built production **FastAPI** backend with **PostgreSQL** storage and **Redis** caching
+**Developer Advocate, Research and Evaluation, Kombai** `Jan 2026 - Feb 2026 · Remote`
+Evaluated an AI-to-frontend code agent across 100+ test cases and documented three failure categories with adversarial prompt suites.
 
 ---
 
-### 🔬 AI/ML Intern and Team Lead — Infosys Springboard `Oct – Dec 2025 · Remote` · [📜 Certifications](https://drive.google.com/drive/folders/1m69-YSqE7vyTFA5rc79EsYIw5WBF8sUU?usp=sharing)
-- Led a team of 5 as **Team Lead** to build **ScoreSight**, an EPL match and season outcome prediction system, achieving **97.2% accuracy** on league winner classification and **R² = 0.977** on score regression
-- Applied **SHAP** for post-hoc interpretability; reduced preprocessing code by **70%** via reusable Scikit-learn pipelines, versioned with MLflow across 10 tracked experiments
+## Featured Projects
 
----
-
-### 🤖 Agentic AI Intern — Multiverz `Nov – Dec 2025 · Remote`
-- Designed **AgentBoard**: 4-agent enterprise AI advisory platform for a Sri Lankan listed company
-- Orchestrated via **LangGraph + CrewAI**; hybrid RAG with vector DB + knowledge graph delivering board-ready insights in **under 30 minutes**
-
----
-
-### 🧪 Developer Advocate, Research and Evaluation — Kombai `Jan – Feb 2026 · Remote`
-- Evaluated an AI-to-frontend code generation agent for hallucinations, layout drift, and CSS misattribution across **100+ test cases**
-- Built adversarial prompt suites; root-cause reports directly informed generation pipeline improvements
-
----
-
-### 🔭 Research Intern — IUCAA Pune `May 2019`
-- Studied Mars Retrograde Motion and its gravitational effects; developed IoT-based instrumentation and collaborated on computational data analysis
-
----
-
-## 🧪 Projects
-
-<details open>
-<summary><b>🕸️ ARGUS — Graph-Based Merchant Fraud Collusion Detection</b> &nbsp; <a href="https://github.com/prathameshfuke/argus">[ GitHub ]</a> &nbsp; <a href="https://argus-ten-topaz.vercel.app">[ Live ]</a></summary>
-<br/>
-
-> Fraud rings are invisible to rule-based engines because each individual account looks legitimate — the coordination only surfaces when analysing relational metadata across the full account population.
-
-- IDF-weighted multigraph over merchant accounts (shared device, payment token, IP, billing address)
-- **Louvain** community detection with residual re-detection pass for tight sub-rings
-- 6-factor composite collusion score (graph density, refund rate, promo usage, velocity, account age, edge diversity)
-- **93.9% precision / 62.0% recall** at balanced triage threshold on 50,000 synthetic accounts with 587 fraud-ring accounts
-- React 19 + Cytoscape.js analyst workstation with interactive triage queue and evidence dossiers
-- 28 automated tests passing
-
-`Python` `FastAPI` `React 19` `Cytoscape.js` `NetworkX` `Louvain` `Docker`
-
-</details>
-
----
-
-<details open>
-<summary><b>📈 L_EXEC — Execution-Aware Loss for Limit Order Book Prediction</b> &nbsp; <code>2026</code> &nbsp; <a href="https://github.com/prathameshfuke/quantres">[ GitHub ]</a></summary>
-<br/>
-
-> Standard cross-entropy treats all mispredictions equally. In live trading, the wrong prediction in a wide spread or deep queue costs far more. **L_EXEC penalises predictions by spread, queue depth, and fill probability.**
-
-| Metric | Baseline | **L_EXEC** |
+| Project | What it is | Links |
 |---|---|---|
-| PnL | baseline | **+1.8%** |
-| Sharpe Ratio | 1.24 | **1.87** |
-| Significance | — | **p < 0.001** |
-
-- Validated via **Diebold-Mariano** tests across high, normal, and low volatility regimes
-- Full ablation study across all three loss components
-- Research paper in preparation, not yet published
-
-`PyTorch` `DeepLOB` `FI-2010` `NumPy` `SciPy` `Diebold-Mariano`
-
-</details>
-
----
-
-<details open>
-<summary><b>📄 TenderExtractPro — Hybrid RAG for Government Tender Documents</b> &nbsp; <code>Feb 2026</code> &nbsp; <a href="https://github.com/prathameshfuke/TenderExtractPro">[ GitHub ]</a></summary>
-<br/>
-
-- **Hybrid retrieval**: BM25 sparse + FAISS dense + dedicated table extraction pipeline
-- **85–90% accuracy** on 50+ complex government tender PDF types
-- GGUF-quantized LLaMA for **zero-cost CPU-only inference** · FastAPI returns structured JSON with per-source citations
-- Full RAGAS evaluation suite built in
-
-`Python` `LangChain` `BM25` `FAISS` `LLaMA` `GGUF` `FastAPI` `RAGAS`
-
-</details>
+| **nash** | Game-theory dev team for Claude Code. Parallel agents compete instead of herding: `decide`, `review`, `debug`, `test`, `loop`. In my dev runs, plain fan-out gave 1 distinct approach out of 5 agents versus 5 out of 5 with nash, and a weak test suite went from 38% to 100% mutation score. | [GitHub](https://github.com/prathameshfuke/nash) |
+| **Smriti** | Offline-first PWA for dementia patients and caregivers (Smart India Hackathon SIH26003). "Ask Smriti" AI companion grounded in a patient Memory Bank, 15 cognitive games, 7 languages, Bhashini speech, Web Push. Next.js, TypeScript, Supabase, Groq. | [Live](https://smritimemory.vercel.app) · [GitHub](https://github.com/prathameshfuke/smriti) |
+| **ARGUS** | Graph-based merchant fraud collusion detection. IDF-weighted multigraph, Louvain communities, 6-factor score, 93.9% precision at balanced triage on 50,000 synthetic accounts, React and Cytoscape.js analyst workstation, 28 tests. | [Live](https://argus-ten-topaz.vercel.app) · [GitHub](https://github.com/prathameshfuke/argus) |
+| **AgeWell** | Eldercare platform: ESP32 vitals over MQTT with Kalman filtering (40% less noise), prescription OCR, LLM health assistant, emergency alerts. Patent application filed, top 300 of 3,000+ at VibeCon 2026. | [Live](https://agewell-pi.vercel.app) · [GitHub](https://github.com/prathameshfuke/agewell) |
+| **ScoreSight** | EPL match and season prediction with 54 leakage-safe features, LightGBM and XGBoost ensemble. | [Live](https://scoresight.streamlit.app) · [GitHub](https://github.com/prathameshfuke/scoresight) |
+| **TenderExtractPro** | Production hybrid RAG for government tenders, 85 to 90% extraction accuracy over 50+ PDF types, zero-GPU inference. | [GitHub](https://github.com/prathameshfuke/TenderExtractPro) |
+| **ContextWeave** | Local-first persistent memory layer for AI coding agents: SQLite, FTS5 and sqlite-vec hybrid search, 15 MCP tools via FastMCP. | [GitHub](https://github.com/prathameshfuke/contextweave) |
+| **L-EXEC** | Execution-aware PyTorch loss for limit order book prediction: Sharpe 1.87 vs 1.24 baseline, +1.8% PnL (p < 0.001). Paper in preparation. | [GitHub](https://github.com/prathameshfuke/quantres) |
+| **HealthSentinel** | BERT + LoRA medical NER at 95% precision, React Native app. SIH 2025 semi-finalist, 2nd of 120 teams in the internal round. | [GitHub](https://github.com/prathameshfuke/healthsentinel) · [Demo](https://youtu.be/JUrta4EyUmA) |
+| **GyanBit** | DIY 8-bit STEM game console on RP2040 with a custom JS runtime in 264KB RAM. Judges' Choice Special Award, HackSprint v7.0. | |
 
 ---
 
-<details>
-<summary><b>🏥 HealthSentinel — Medical NER & Outbreak Detection &nbsp; 🏆 SIH 2025 Semi-finalist</b> &nbsp; <a href="https://github.com/prathameshfuke/healthsentinel">[ GitHub ]</a> &nbsp; <a href="https://youtu.be/JUrta4EyUmA">[ Demo ]</a></summary>
-<br/>
+## Tech Stack
 
-- **Smart India Hackathon 2025 — 2nd / 120 teams · Internal Round**
-- Fine-tuned `bert-base-uncased` with **LoRA/PEFT** for medical NER: diagnoses, medications, symptoms — **95% precision**, **40% fewer trainable parameters** than full fine-tuning
-- Firebase Cloud Functions backend with sub-500ms inference latency · React Native + TypeScript mobile app with Firestore real-time sync
-
-`Python` `BERT` `LoRA/PEFT` `HuggingFace` `Firebase` `React Native` `TypeScript` `PostgreSQL`
-
-</details>
+**Languages:** Python, JavaScript, TypeScript, SQL
+**AI and LLMs:** PyTorch, LangChain, LangGraph, CrewAI, FAISS, RAGAS, MCP (FastMCP), HuggingFace, LoRA/PEFT, GGUF, scikit-learn, XGBoost, LightGBM, SHAP, MLflow
+**Backend and Data:** FastAPI, Flask, Next.js, PostgreSQL, Supabase, Firebase, Redis, SQLite
+**Frontend:** React, React Native, Tailwind CSS
+**Cloud and DevOps:** GCP (47 badges), Vertex AI, Docker, Git, Linux, Vercel
 
 ---
 
-<details>
-<summary><b>👴 AgeWell — AI-Powered Elderly Health Monitoring Platform</b> &nbsp; <a href="https://github.com/prathameshfuke/agewell">[ GitHub ]</a> &nbsp; <a href="https://agewell-pi.vercel.app">[ Live ]</a></summary>
-<br/>
+## Achievements
 
-- Real-time vitals: SpO₂, heart rate, temperature, BP via **ESP32 + MQTT**
-- **Kalman filter** sensor fusion reducing noise by **40%** · Prescription OCR at **95% accuracy**
-- Multi-channel emergency alerting (WhatsApp + push) · Caregiver-elder linking via 6-character codes
-- **Government of India patent filed** (App. No. 202621035936) · Top 300 of 3,000+ applicants at VibeCon 2026
-
-`React + Vite` `Flask` `Supabase` `Groq` `Gemini` `ESP32` `MQTT`
-
-</details>
+- Amazon ML Summer School 2026, selected from 1.34L+ applicants
+- Judges' Choice Special Award, HackSprint v7.0 (120+ teams)
+- Codeforces Specialist, [shuracodes](https://codeforces.com/profile/shuracodes)
+- Smart India Hackathon 2025 semi-finalist, 2nd of 120 teams (internal round)
+- Anthropic: [Introduction to Model Context Protocol](https://verify.skilljar.com/c/65opg2ksk5qv) · [AI Fluency Framework and Foundations](https://verify.skilljar.com/c/9gf2un6427s6)
+- Claude Academy: [Model Context Protocol, Advanced topics](https://academy.claude.com/verify/a830d2f6543f1dc97cf510c8eb246174) · [Building effective human-agent teams](https://academy.claude.com/verify/dfc0a08aa56b61fcf32258c119835203)
+- Oracle Cloud AI Foundations · [Google Cloud, 47 badges](https://www.skills.google/public_profiles/51593f1b-e3d7-4e4d-bdea-9322678914bd) · [Infosys Springboard, 15 certifications](https://drive.google.com/drive/folders/1m69-YSqE7vyTFA5rc79EsYIw5WBF8sUU?usp=sharing)
 
 ---
 
-<details>
-<summary><b>⚽ ScoreSight — EPL Match & Season Outcome Prediction</b> &nbsp; <a href="https://github.com/prathameshfuke/scoresight">[ GitHub ]</a> &nbsp; <a href="https://scoresight.streamlit.app">[ Live App ]</a></summary>
-<br/>
+## Open Source
 
-- Built during the Infosys Springboard internship as Team Lead
-- 54 leakage-safe features with strict temporal train-test splits · **97.2% accuracy** (league winner) · **R² = 0.977** (score regression)
-- Interactive **Streamlit** deployment
-
-`Python` `LightGBM` `XGBoost` `Scikit-learn` `Streamlit`
-
-</details>
-
----
-
-<details>
-<summary><b>🧠 ContextWeave — Persistent Agentic Memory Layer</b> &nbsp; <code>2026</code> &nbsp; <a href="https://github.com/prathameshfuke/contextweave">[ GitHub ]</a></summary>
-<br/>
-
-- Local-first persistent memory and knowledge graph for AI coding agents, SQLite WAL backend with ACID guarantees
-- Hybrid BM25 (FTS5) and vector search (sqlite-vec) with cosine-similarity memory consolidation
-- 15 MCP tools via FastMCP server · native Claude Code integration via Pre/PostToolUse hooks · Obsidian vault sync
-
-`Python` `SQLite` `FTS5` `sqlite-vec` `FastMCP` `sentence-transformers`
-
-</details>
-
----
-
-<details>
-<summary><b>🎮 GyanBit — DIY 8-bit STEM Game Console &nbsp; 🏆 Judges' Choice Special Award, HackSprint v7.0</b> &nbsp; <code>2026</code></summary>
-<br/>
-
-- Complete software stack on **Raspberry Pi RP2040**: C HAL · PIO assembly display driver · lightweight JS interpreter (264KB RAM)
-- Student-facing **bit.\* API** reduces writing a working game to approximately 10 lines of code
-- **Judges' Choice Special Award, HackSprint v7.0** (120+ teams)
-
-`C` `PIO Assembly` `RP2040` `JavaScript Runtime`
-
-</details>
-
----
-
-<details>
-<summary><b>📊 PrimeTrade — Crypto Behavioural Finance Analysis</b> &nbsp; <a href="https://github.com/prathameshfuke/primetrade">[ GitHub ]</a></summary>
-<br/>
-
-- NLP sentiment analysis correlating **Bitcoin Fear/Greed Index** with 10,000+ trader records
-- Identified momentum and contrarian trading patterns (**p < 0.05**)
-
-`Python` `NLP` `Pandas`
-
-</details>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-
-[![Skills](https://skillicons.dev/icons?i=python,js,ts,sql&theme=dark&perline=10)](https://skillicons.dev)
-
-**ML / AI / GenAI**
-
-[![Skills](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark&perline=10)](https://skillicons.dev)
-
-**Infrastructure & Cloud**
-
-[![Skills](https://skillicons.dev/icons?i=fastapi,flask,docker,gcp,firebase,postgres,mongodb,redis,linux,vercel&theme=dark&perline=10)](https://skillicons.dev)
-
-**Dev Tools**
-
-[![Skills](https://skillicons.dev/icons?i=git,github,vscode,react&theme=dark&perline=10)](https://skillicons.dev)
-
-</div>
-
-**Specialist libraries:** `LangChain` · `LangGraph` · `CrewAI` · `FAISS` · `BM25` · `LLaMA` · `Mistral` · `GGUF` · `LoRA/PEFT` · `HuggingFace` · `RAGAS` · `SHAP` · `Optuna` · `MLflow` · `XGBoost` · `LightGBM` · `NetworkX`
-
----
-
-## 🏆 Achievements & Certifications
-
-| | Achievement | Details | Year |
-|---|---|---|---|
-| 🎯 | **Judges' Choice Special Award — HackSprint v7.0** | GyanBit · 120+ teams | 2026 |
-| 🚀 | **Amazon ML Summer School 2026** | Selected from 1.34L+ applicants | 2026 |
-| 🔢 | **Codeforces Specialist** | [shuracodes](https://codeforces.com/profile/shuracodes) | 2026 |
-| 🥈 | **SIH 2025 — 2nd / 120 Teams** | Internal Round · BERT + LoRA Medical NER | 2025 |
-| 🎓 | **Academic Rank 1** | Two consecutive academic years · MMCOE · Top 3 all semesters · CGPA 9.56/10 | 2023–25 |
-| 📄 | **Government of India Patent Filed** | AgeWell medicine dispensing system · App. No. 202621035936 | 2026 |
-| 🔐 | **Anthropic AI Fluency Framework and Foundations** | Co-issued with UCC, Ringling College, HEA · Credential 9gf2un6427s6 | May 2026 |
-| 🔐 | **Anthropic MCP Certified** | Introduction to Model Context Protocol · Credential 65opg2ksk5qv | May 2026 |
-| ☁️ | **Oracle Cloud AI Foundations** | 1Z0-1122-25 · Credential 102972266OCI25AICFA | Oct 2025 |
-| ☁️ | **Google Cloud — 47 Badges** | [Vertex AI · Responsible AI · BigQuery ML · Kubernetes](https://www.skills.google/public_profiles/51593f1b-e3d7-4e4d-bdea-9322678914bd) | 2025 |
-| 📜 | **Infosys Springboard — 15 Certifications** | [90% on AI Primer test](https://drive.google.com/drive/folders/1m69-YSqE7vyTFA5rc79EsYIw5WBF8sUU?usp=sharing) | 2025 |
-
----
-
-## 🌱 Open Source Contributions
-
-| Project | Contribution | Repo |
-|---|---|---|
-| **DIPY** — Diffusion MRI in Python | Tractography workflows · scientific computing utilities · PR #3793 merged, PR #3800 in review | [github.com/dipy/dipy](https://github.com/dipy/dipy) |
-| **FURY-GL** — Scientific 3D Visualization | OpenGL rendering components · Windows documentation build crash fix · RST warning resolution | [github.com/fury-gl/fury](https://github.com/fury-gl/fury) |
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<p>
-<img src="https://img.shields.io/github/followers/prathameshfuke?style=for-the-badge&color=1f6feb&labelColor=0d1117"/>
-<img src="https://img.shields.io/github/stars/prathameshfuke?style=for-the-badge&color=1f6feb&labelColor=0d1117&label=Total%20Stars"/>
-</p>
-
-<br/>
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=prathameshfuke&theme=github-dark-blue&hide_border=true&date_format=j%20M%5B%20Y%5D&fire=58A6FF&ring=1f6feb&currStreakLabel=58A6FF&cache_seconds=1800)](https://git.io/streak-stats)
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=prathameshfuke&color=1f6feb&style=flat-square&label=Profile+Views"/>
-
-<br/><br/>
-
-
-</div>
-
----
-
-## 🔭 Research Interests
-
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│  📈  Quantitative Finance      Execution-aware ML · LOB modelling            │
-│                                · market microstructure dynamics              │
-│                                                                              │
-│  🎮  Game Theory & Soc. Choice Nash equilibria · fair division algorithms    │
-│                                · algorithmic decision-making (multi-agent)   │
-│                                                                              │
-│  🧠  LLM Research              Reasoning · hallucination · RLHF · alignment  │
-│                                                                              │
-│  👥  Behavioural AI            Preference learning · human-AI dynamics       │
-│                                                                              │
-│  🔢  Competitive Programming   Codeforces Specialist                        │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
+- **[DIPY](https://github.com/dipy/dipy):** tractography workflows and scientific computing utilities, PR #3793 merged
+- **[FURY-GL](https://github.com/fury-gl/fury):** OpenGL rendering components, Windows docs build crash fix
 
 ---
 
 <div align="center">
 
-**Founder @ Nelviq (Forward Deployed Engineer) &nbsp;·&nbsp; Open to AI/ML Research Internships &nbsp;·&nbsp; Pune, India · Remote-friendly**
+[![Streak](https://streak-stats.demolab.com?user=prathameshfuke&theme=github-dark-blue&hide_border=true)](https://git.io/streak-stats)
 
-`prathameshfuke@icloud.com` · `+91-7249371213`
+`prathameshfuke@icloud.com` · Pune, India · Open to AI/ML internships and full-time roles
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:0d1117&height=100&section=footer" width="100%"/>
 
