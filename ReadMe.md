@@ -19,7 +19,7 @@
 
 ## About
 
-Pre-final year B.E. student in Electronics and Telecommunication (Honours in Data Science) in Pune, CGPA 9.56/10, Rank 1 for two consecutive academic years. I build agentic AI systems, hybrid RAG pipelines and full stack products, and most of what is listed below is deployed and live. Amazon ML Summer School 2026 trainee (selected from 1.34L+ applicants).
+Final year B.E. student in Electronics and Telecommunication (Honours in Data Science) in Pune, CGPA 9.56/10, Rank 1 for two consecutive academic years. I build agentic AI systems, hybrid RAG pipelines and full stack products, and most of what is listed below is deployed and live. Amazon ML Summer School 2026 trainee (selected from 1.34L+ applicants).
 
 ---
 
