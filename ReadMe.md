@@ -64,13 +64,13 @@ Evaluated an AI-to-frontend code agent across 100+ test cases and documented thr
 
 Bug fixes and documentation in scientific Python and AI tooling, including Google Summer of Code organizations.
 
-| Organization | Work | Status |
-|---|---|---|
-| [DIPY](https://github.com/dipy) | Neuroimaging library documentation and tutorials | Merged |
-| [ChunkHound](https://github.com/chunkhound) | Database storage fix and site improvements | Merged |
-| [Mesa](https://github.com/mesa) | Agent-based modelling framework bug fixes | In review |
-| [Accord Project](https://github.com/accordproject) | Smart legal contract playground fixes | In review |
-| [FURY](https://github.com/fury-gl) | Windows docs build issue | Reported |
+| Organization | Work |
+|---|---|
+| [DIPY](https://github.com/dipy) | Neuroimaging library documentation and tutorials |
+| [ChunkHound](https://github.com/chunkhound) | Database storage fix and site improvements |
+| [Mesa](https://github.com/mesa) | Agent-based modelling framework bug fixes |
+| [Accord Project](https://github.com/accordproject) | Smart legal contract playground fixes |
+| [FURY](https://github.com/fury-gl) | Reported a Windows docs build crash |
 
 ---
 
