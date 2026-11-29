@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:0d1117&height=120&section=header" width="100%"/>
-
-# Prathamesh Fuke
+<img src="globe.svg" alt="Prathamesh Fuke, AI Engineer, LLM and Agent Systems, Full Stack" width="100%"/>
 
 **AI Engineer · LLM and Agent Systems · Full Stack · Pune, India**
 
@@ -62,6 +60,34 @@ Evaluated an AI-to-frontend code agent across 100+ test cases and documented thr
 
 ---
 
+## Open Source
+
+Bug fixes and docs in scientific Python and AI tooling, including Google Summer of Code organizations (Mesa, DIPY, Accord Project). Bug fixes come with a reproduction and, where it applies, a regression test.
+
+**Merged**
+
+| Project | Contribution |
+|---|---|
+| [ChunkHound](https://github.com/chunkhound/chunkhound) | [#590](https://github.com/chunkhound/chunkhound/pull/590) Count DuckDB overflow blocks when measuring database fragmentation |
+| [ChunkHound](https://github.com/chunkhound/chunkhound) | [#591](https://github.com/chunkhound/chunkhound/pull/591) Hover tooltips for the site's navigation icons |
+| [DIPY](https://github.com/dipy/dipy) | [#3793](https://github.com/dipy/dipy/pull/3793) Documentation for the PAM5 file format |
+| [DIPY](https://github.com/dipy/dipy) | [#3800](https://github.com/dipy/dipy/pull/3800) Tutorial for saving and loading QuickBundles clustering results |
+
+**In review**
+
+| Project | Contribution |
+|---|---|
+| [Mesa](https://github.com/mesa/mesa) | [#4286](https://github.com/mesa/mesa/pull/4286) Schelling example crashed on its first step when the density slider was at its maximum |
+| [Mesa Examples](https://github.com/mesa/mesa-examples) | [#511](https://github.com/mesa/mesa-examples/pull/511) Warehouse robots drifted to shelf height on a 3D grid and collided, crashing about 6 in 10 runs |
+| [Mesa Examples](https://github.com/mesa/mesa-examples) | [#512](https://github.com/mesa/mesa-examples/pull/512) Warehouse robots never reached the loading dock; all 23,708 deliveries across 300 simulated runs now end at the dock |
+| [ChunkHound](https://github.com/chunkhound/chunkhound) | [#600](https://github.com/chunkhound/chunkhound/pull/600) Clear import error when a source checkout shadows the installed native wheel |
+| [Accord Project](https://github.com/accordproject/template-playground) | [#1183](https://github.com/accordproject/template-playground/pull/1183) Stop reporting request/response types as missing when the model has errors |
+| [Accord Project](https://github.com/accordproject/template-playground) | [#1185](https://github.com/accordproject/template-playground/pull/1185) Hide the `trigger()` link for a message that was never sent |
+
+**Issues reported:** [FURY #1139](https://github.com/fury-gl/fury/issues/1139), Sphinx docs build crashed on Windows because of a missing file encoding in `apigen.py`
+
+---
+
 ## Tech Stack
 
 **Languages:** Python, JavaScript, TypeScript, SQL
@@ -84,10 +110,13 @@ Evaluated an AI-to-frontend code agent across 100+ test cases and documented thr
 
 ---
 
-## Open Source
+## Contributions in 3D
 
-- **[DIPY](https://github.com/dipy/dipy):** tractography workflows and scientific computing utilities, PR #3793 merged
-- **[FURY-GL](https://github.com/fury-gl/fury):** OpenGL rendering components, Windows docs build crash fix
+<div align="center">
+
+<img src="profile-3d-contrib/profile-night-view.svg" alt="3D contribution calendar" width="100%"/>
+
+</div>
 
 ---
 
