@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="globe.svg" alt="Prathamesh Fuke, AI Engineer, LLM and Agent Systems, Full Stack" width="100%"/>
+<img src="header.svg" alt="Prathamesh Fuke, AI Engineer, LLM and Agent Systems, Full Stack" width="100%"/>
 
 **AI Engineer · LLM and Agent Systems · Full Stack · Pune, India**
 

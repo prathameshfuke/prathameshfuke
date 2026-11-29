@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
+<defs><linearGradient id="line" x1="0" x2="1"><stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
+<stop offset="50%" stop-color="#58a6ff" stop-opacity="0.8"/><stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/></linearGradient></defs>
+<rect width="900" height="200" rx="14" fill="#0d1117"/>
+<text x="450.0" y="82" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#f0f6fc">Prathamesh Fuke</text>
+<text x="450.0" y="114" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e" letter-spacing="0.4">AI Engineer  ·  LLM and Agent Systems  ·  Full Stack</text>
+<rect x="270.0" y="134" width="360" height="1.2" fill="url(#line)"/>
+<text x="450.0" y="164" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#58a6ff">&gt; building agents that ship<tspan><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>_</tspan></text>
+</svg>
