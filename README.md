@@ -35,25 +35,34 @@ Final-year E&TC student (Honours in Data Science) in Pune, **CGPA 9.56**, rank 1
 
 | Project | What it is | Links |
 |---|---|---|
-| **nash** | Game-theory dev team for Claude Code: parallel agents compete instead of herding. 5 of 5 distinct approaches versus 1 of 5 with plain fan-out. | [code](https://github.com/prathameshfuke/nash) |
-| **Smriti** | Offline-first PWA for dementia patients and caregivers (SIH26003). AI companion grounded in a memory bank, 15 cognitive games, 7 languages. | [live](https://smritimemory.vercel.app) · [code](https://github.com/prathameshfuke/smriti) |
-| **ARGUS** | Graph-based merchant fraud collusion detection. 93.9% precision on 50,000 accounts, Cytoscape analyst workstation. | [live](https://argus-ten-topaz.vercel.app) · [code](https://github.com/prathameshfuke/argus) |
-| **AgeWell** | ESP32 vitals over MQTT with Kalman filtering, prescription OCR, LLM health assistant. Patent filed. | [live](https://agewell-pi.vercel.app) · [code](https://github.com/prathameshfuke/agewell) |
-| **ContextWeave** | Local-first memory for AI coding agents: SQLite FTS5 + sqlite-vec hybrid search, 15 MCP tools. | [code](https://github.com/prathameshfuke/contextweave) |
-| **TenderExtractPro** | Production hybrid RAG for tenders, 85–90% extraction accuracy over 50+ PDF layouts, no GPU. | [code](https://github.com/prathameshfuke/TenderExtractPro) |
-| **L-EXEC** | Execution-aware PyTorch loss for limit order books: Sharpe 1.87 vs 1.24 baseline. Paper in preparation. | [code](https://github.com/prathameshfuke/quantres) |
-| **GyanBit** | 8-bit STEM game console on RP2040 with a custom JS runtime in 264 KB RAM. Judges' Choice, HackSprint v7.0. | |
+| <img src="logos/nash.svg" width="22" height="22" align="center"/>&nbsp; **nash** | Game-theory dev team for Claude Code: parallel agents compete instead of herding. 5 of 5 distinct approaches versus 1 of 5 with plain fan-out. | [code](https://github.com/prathameshfuke/nash) |
+| <img src="logos/smriti.png" width="22" height="22" align="center"/>&nbsp; **Smriti** | Offline-first PWA for dementia patients and caregivers (SIH26003). AI companion grounded in a memory bank, 15 cognitive games, 7 languages. | [live](https://smritimemory.vercel.app) · [code](https://github.com/prathameshfuke/smriti) |
+| <img src="logos/argus.svg" width="22" height="22" align="center"/>&nbsp; **ARGUS** | Graph-based merchant fraud collusion detection. 93.9% precision on 50,000 accounts, Cytoscape analyst workstation. | [live](https://argus-ten-topaz.vercel.app) · [code](https://github.com/prathameshfuke/argus) |
+| <img src="logos/agewell.svg" width="22" height="22" align="center"/>&nbsp; **AgeWell** | ESP32 vitals over MQTT with Kalman filtering, prescription OCR, LLM health assistant. Patent filed. | [live](https://agewell-pi.vercel.app) · [code](https://github.com/prathameshfuke/agewell) |
+| <img src="logos/contextweave.png" width="22" height="22" align="center"/>&nbsp; **ContextWeave** | Local-first memory for AI coding agents: SQLite FTS5 + sqlite-vec hybrid search, 15 MCP tools. | [code](https://github.com/prathameshfuke/contextweave) |
+| <img src="logos/tenderextractpro.svg" width="22" height="22" align="center"/>&nbsp; **TenderExtractPro** | Production hybrid RAG for tenders, 85–90% extraction accuracy over 50+ PDF layouts, no GPU. | [code](https://github.com/prathameshfuke/TenderExtractPro) |
+| <img src="logos/l-exec.svg" width="22" height="22" align="center"/>&nbsp; **L-EXEC** | Execution-aware PyTorch loss for limit order books: Sharpe 1.87 vs 1.24 baseline. Paper in preparation. | [code](https://github.com/prathameshfuke/quantres) |
+| <img src="logos/gyanbit.svg" width="22" height="22" align="center"/>&nbsp; **GyanBit** | 8-bit STEM game console on RP2040 with a custom JS runtime in 264 KB RAM. Judges' Choice, HackSprint v7.0. | |
 
 ## Stack
 
-| | |
-|---|---|
-| **Agentic coding** | Claude Code · Codex · Cursor · Kiro |
-| **Agent orchestration** | Multi-agent and competing agents · Claude Code subagents, skills, hooks · MCP servers · LangGraph · CrewAI |
-| **AI and LLMs** | PyTorch · LangChain · FAISS · RAGAS · HuggingFace · LoRA/PEFT · GGUF · scikit-learn · XGBoost · LightGBM · SHAP · MLflow |
-| **Backend and data** | Python · FastAPI · Flask · PostgreSQL · Supabase · Redis · SQLite |
-| **Frontend** | TypeScript · React · Next.js · React Native · Tailwind |
-| **Cloud** | GCP (47 badges) · Vertex AI · Docker · Vercel · Linux |
+**Agentic coding**<br>
+![Claude Code](https://img.shields.io/badge/Claude%20Code-0D0D0D?style=flat-square&logo=claude&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-0D0D0D?style=flat-square) ![Cursor](https://img.shields.io/badge/Cursor-0D0D0D?style=flat-square&logo=cursor&logoColor=white) ![Kiro](https://img.shields.io/badge/Kiro-0D0D0D?style=flat-square)
+
+**Agent orchestration**<br>
+![Multi-agent](https://img.shields.io/badge/Multi--agent-0D0D0D?style=flat-square) ![Competing agents](https://img.shields.io/badge/Competing%20agents-0D0D0D?style=flat-square) ![Subagents, skills, hooks](https://img.shields.io/badge/Subagents%2C%20skills%2C%20hooks-0D0D0D?style=flat-square&logo=claude&logoColor=white) ![MCP servers](https://img.shields.io/badge/MCP%20servers-0D0D0D?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-0D0D0D?style=flat-square&logo=langgraph&logoColor=white) ![CrewAI](https://img.shields.io/badge/CrewAI-0D0D0D?style=flat-square&logo=crewai&logoColor=white)
+
+**AI and LLMs**<br>
+![PyTorch](https://img.shields.io/badge/PyTorch-0D0D0D?style=flat-square&logo=pytorch&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-0D0D0D?style=flat-square&logo=langchain&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-0D0D0D?style=flat-square) ![RAGAS](https://img.shields.io/badge/RAGAS-0D0D0D?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-0D0D0D?style=flat-square&logo=huggingface&logoColor=white) ![LoRA / PEFT](https://img.shields.io/badge/LoRA%20/%20PEFT-0D0D0D?style=flat-square) ![GGUF](https://img.shields.io/badge/GGUF-0D0D0D?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-0D0D0D?style=flat-square&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-0D0D0D?style=flat-square) ![LightGBM](https://img.shields.io/badge/LightGBM-0D0D0D?style=flat-square) ![SHAP](https://img.shields.io/badge/SHAP-0D0D0D?style=flat-square) ![MLflow](https://img.shields.io/badge/MLflow-0D0D0D?style=flat-square&logo=mlflow&logoColor=white)
+
+**Backend and data**<br>
+![Python](https://img.shields.io/badge/Python-0D0D0D?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-0D0D0D?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-0D0D0D?style=flat-square&logo=flask&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D0D0D?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-0D0D0D?style=flat-square&logo=supabase&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-0D0D0D?style=flat-square&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-0D0D0D?style=flat-square&logo=sqlite&logoColor=white)
+
+**Frontend**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-0D0D0D?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-0D0D0D?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-0D0D0D?style=flat-square&logo=nextdotjs&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-0D0D0D?style=flat-square&logo=react&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-0D0D0D?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Cloud**<br>
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-0D0D0D?style=flat-square&logo=googlecloud&logoColor=white) ![Vertex AI](https://img.shields.io/badge/Vertex%20AI-0D0D0D?style=flat-square&logo=googlecloud&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0D0D0D?style=flat-square&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-0D0D0D?style=flat-square&logo=vercel&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-0D0D0D?style=flat-square&logo=linux&logoColor=white)
 
 ## Honors
 
