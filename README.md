@@ -22,47 +22,68 @@ Final-year E&TC student (Honours in Data Science) in Pune, **CGPA 9.56**, rank 1
 
 ## Experience
 
+<!-- experience:start -->
 | Role | Where | When |
 |---|---|---|
-| **Full Stack Developer Intern.** Product analytics platform: Python and PostgreSQL service, React and TypeScript admin dashboard. Governance and QC for an AI ad-management assistant. | VenXR | Now |
-| **Forward Deployed Engineer.** Shipped [AgeWell](https://agewell-pi.vercel.app) (IoT + LLM eldercare, patent filed) and SAHA (agentic meeting intelligence, multilingual ASR on multi-GPU). | Nelviq | 2025 – 2026 |
-| **Generative AI Engineer Intern.** Hybrid RAG (BM25 + FAISS) for government tenders: review time from 4+ hours to under 3 minutes on CPU-only LLaMA. LangGraph agents on FastAPI, evaluated with RAGAS. | AIGenity | 2026 |
-| **AI/ML Intern, team lead of 5.** [ScoreSight](https://scoresight.streamlit.app), EPL outcome predictor, 97.2% accuracy, SHAP and MLflow. | Infosys Springboard | 2025 |
-| **Agentic AI Intern.** AgentBoard, a 4-agent advisory platform on LangGraph and CrewAI, board-ready insights in under 30 minutes. | Multiverz | 2025 |
-| **Developer Advocate.** Evaluated an AI-to-frontend agent over 100+ cases with adversarial prompt suites. | Kombai | 2026 |
+| **Full Stack Developer Intern.** Building AdsGPT, an AI-first workspace to create, govern and analyze ad campaigns across Meta Ads, Google Ads, Amazon Ads and DV360. | VenXR | Sep 2026 – now |
+| **Generative AI Engineer Intern.** Architected production RAG systems for government tender document processing. The company was called Datasmith AI during the internship and has since rebranded to AIGenity. | AIGenity | Feb 2026 – Aug 2026 |
+| **Developer Advocate, Research and Evaluation.** Evaluated an AI-to-frontend code generation agent for reliability and accuracy. | Kombai | Jan 2026 – Feb 2026 |
+| **AI/ML Intern.** Led a team of 5 on applied ML research. Built ScoreSight, an EPL match and season outcome predictor. | Infosys Springboard | Oct 2025 – Dec 2025 |
+| **Agentic AI Intern.** Designed a multi-agent enterprise advisory platform for a Sri Lankan listed company. | Multiverz | Nov 2025 – Dec 2025 |
+| **Forward Deployed Engineer.** Built AgeWell (eldercare IoT health monitoring) and SAHA (agentic meeting intelligence). Patent filed with the Government of India. | Nelviq | Aug 2025 – Sep 2026 |
+| **Research Intern.** School Students Summer Programme at the Inter-University Centre for Astronomy and Astrophysics. | IUCAA | May 2019 |
+<!-- experience:end -->
 
 ## Projects
 
+<!-- projects:start -->
 | Project | What it is | Links |
 |---|---|---|
-| **nash** | Game-theory dev team for Claude Code: parallel agents compete instead of herding. 5 of 5 distinct approaches versus 1 of 5 with plain fan-out. | [code](https://github.com/prathameshfuke/nash) |
-| **Smriti** | Offline-first PWA for dementia patients and caregivers (SIH26003). AI companion grounded in a memory bank, 15 cognitive games, 7 languages. | [live](https://smritimemory.vercel.app) · [code](https://github.com/prathameshfuke/smriti) |
-| **ARGUS** | Graph-based merchant fraud collusion detection. 93.9% precision on 50,000 accounts, Cytoscape analyst workstation. | [live](https://argus-ten-topaz.vercel.app) · [code](https://github.com/prathameshfuke/argus) |
-| **AgeWell** | ESP32 vitals over MQTT with Kalman filtering, prescription OCR, LLM health assistant. Patent filed. | [live](https://agewell-pi.vercel.app) · [code](https://github.com/prathameshfuke/agewell) |
-| **ContextWeave** | Local-first memory for AI coding agents: SQLite FTS5 + sqlite-vec hybrid search, 15 MCP tools. | [code](https://github.com/prathameshfuke/contextweave) |
-| **TenderExtractPro** | Production hybrid RAG for tenders, 85–90% extraction accuracy over 50+ PDF layouts, no GPU. | [code](https://github.com/prathameshfuke/TenderExtractPro) |
-| **L-EXEC** | Execution-aware PyTorch loss for limit order books: Sharpe 1.87 vs 1.24 baseline. Paper in preparation. | [code](https://github.com/prathameshfuke/quantres) |
-| **GyanBit** | 8-bit STEM game console on RP2040 with a custom JS runtime in 264 KB RAM. Judges' Choice, HackSprint v7.0. | |
+| **Smriti** | Offline-first progressive web app for elderly dementia patients and their caregivers in North Eastern India (Smart India Hackathon problem SIH26003). | [live](https://smritimemory.vercel.app) · [code](https://github.com/prathameshfuke/smriti) |
+| **nuace-db** | git blame tells you who changed a line; git why tells you why. Records every edit an AI coding agent makes between commits, with the prompt and the agent's reasoning, inside the git repo. An open-source, local-first take on the idea behind Zed's DeltaDB, written in Rust. | [live](https://prathameshfuke.github.io/nuace-db/) · [code](https://github.com/prathameshfuke/nuace-db) |
+| **ARGUS** | Graph-based collusion detection and analyst triage platform for merchant fraud prevention. Fraud rings are invisible to rule-based engines because each account looks legitimate on its own. | [live](https://argus-ten-topaz.vercel.app) · [code](https://github.com/prathameshfuke/argus) |
+| **AgeWell** | Real-time elderly health monitoring platform using ESP32 sensors for SpO2, heart rate, temperature and blood pressure. Government of India patent filed. | [live](https://agewell-pi.vercel.app) · [code](https://github.com/prathameshfuke/agewell) |
+| **ScoreSight** | End-to-end ML system predicting EPL match outcomes and season results. Built during the Infosys Springboard internship. | [live](https://scoresight.streamlit.app) · [code](https://github.com/prathameshfuke/scoresight) |
+| **TenderExtractPro** | Hybrid retrieval pipeline for structured data extraction from government tender documents at zero infrastructure cost. | [code](https://github.com/prathameshfuke/TenderExtractPro) |
+| **L-EXEC** | Custom PyTorch loss that penalises limit order book price predictions by real execution costs (spread, queue depth, fill probability). Preprint in preparation. | [code](https://github.com/prathameshfuke/quantres) |
+| **ContextWeave** | Local-first memory and knowledge graph for AI coding agents. Hybrid BM25 and vector search, cosine-similarity memory consolidation, 15 MCP tools, Claude Code integration. | [code](https://github.com/prathameshfuke/contextweave) |
+| **nash** | Claude Code plugin with 5 agent skills (decide, review, debug, test, loop) where parallel agents compete on the same problem and the best answer wins. | [code](https://github.com/prathameshfuke/nash) |
+| **GyanBit** | Complete software stack for a STEM game console aimed at students aged 12 to 17. A working game takes about 10 lines of code. |  |
+| **HealthSentinel** | SIH 2025 semi-finalist, 2nd of 120 teams in the internal round. | [demo](https://youtu.be/JUrta4EyUmA) · [code](https://github.com/prathameshfuke/healthsentinel) |
+| **AgentBoard** | Built at Multiverz. 4-agent enterprise advisory system for a public listed company in Sri Lanka. |  |
+| **PrimeTrade** | NLP sentiment analysis linking the Bitcoin Fear and Greed Index to 10,000+ trader records. | [code](https://github.com/prathameshfuke/primetrade) |
+<!-- projects:end -->
 
 ## Stack
 
+<!-- stack:start -->
 | | |
 |---|---|
+| **Languages** | Python · JavaScript |
+| **Machine learning** | PyTorch · TensorFlow · Scikit-learn · XGBoost · LightGBM · HuggingFace Transformers · BERT · LoRA/PEFT · SHAP · Optuna · MLflow · YOLOv5 |
 | **Agentic coding** | Claude Code · Codex · Cursor · Kiro |
-| **Agent orchestration** | Multi-agent and competing agents · Claude Code subagents, skills, hooks · MCP servers · LangGraph · CrewAI |
-| **AI and LLMs** | PyTorch · LangChain · FAISS · RAGAS · HuggingFace · LoRA/PEFT · GGUF · scikit-learn · XGBoost · LightGBM · SHAP · MLflow |
-| **Backend and data** | Python · FastAPI · Flask · PostgreSQL · Supabase · Redis · SQLite |
-| **Frontend** | TypeScript · React · Next.js · React Native · Tailwind |
-| **Cloud** | GCP (47 badges) · Vertex AI · Docker · Vercel · Linux |
+| **Agent orchestration** | Multi-agent orchestration · Parallel and competing agents · Claude Code subagents · Agent Skills and plugins · Hooks · MCP servers · LangGraph · CrewAI |
+| **LLMs and agents** | LangChain · LangGraph · CrewAI · FAISS · BM25 · LLaMA · Mistral · GGUF quantization · RAG · RAGAS · MCP (FastMCP) · Prompt Engineering · NLP |
+| **Backend and data** | FastAPI · Flask · REST APIs · SQL · PostgreSQL · Supabase · Firebase · Redis · SQLite · MongoDB basics |
+| **Frontend** | React · React Native · TypeScript · HTML · CSS · Tailwind CSS · Framer Motion |
+| **Cloud and DevOps** | GCP (47 badges) · Vertex AI · AWS basics · Docker · Git · GitHub · Linux · Vercel · Netlify |
+| **Embedded** | Raspberry Pi RP2040 · PIO Assembly · ESP32 · MQTT |
+<!-- stack:end -->
 
 ## Honors
 
-- Amazon ML Summer School 2026, selected from 1.34L+ applicants
-- Judges' Choice Special Award, HackSprint v7.0 (120+ teams)
-- Smart India Hackathon 2025 semi-finalist, 2nd of 120 teams in the internal round
-- Codeforces Specialist, [shuracodes](https://codeforces.com/profile/shuracodes)
-- Anthropic: [Model Context Protocol](https://verify.skilljar.com/c/65opg2ksk5qv) · [AI Fluency](https://verify.skilljar.com/c/9gf2un6427s6) · [MCP advanced](https://academy.claude.com/verify/a830d2f6543f1dc97cf510c8eb246174) · [Human-agent teams](https://academy.claude.com/verify/dfc0a08aa56b61fcf32258c119835203)
-- Oracle Cloud AI Foundations · [Google Cloud, 47 badges](https://www.skills.google/public_profiles/51593f1b-e3d7-4e4d-bdea-9322678914bd) · [Infosys Springboard, 15 certifications](https://drive.google.com/drive/folders/1m69-YSqE7vyTFA5rc79EsYIw5WBF8sUU?usp=sharing)
+<!-- honors:start -->
+- **Amazon ML Summer School 2026 Trainee**. Selected from 1,34,000+ applicants
+- **Academic Rank 1 at MMCOE**. Two consecutive years
+- **Patent Filed**. IoT-Enabled Automated Medicine Dispensing System. App. No. 202621035936, Government of India
+- **Judges Choice Special Award, HackSprint v7.0**. 120+ teams. Toycathon 2026 category
+- **ET India Hackathon Semi-finalist**. Solo participant
+- **VibeCon 2026**. Top 300 of 3,000+ applicants
+- **SIH 2025 Semi-finalist**. 2nd of 120 teams, internal round
+- **Codeforces Specialist**. Handle: shuracodes
+
+**Certifications:** [Anthropic: Introduction to Model Context Protocol](https://verify.skilljar.com/c/65opg2ksk5qv) · [Anthropic: Model Context Protocol: Advanced Topics](https://academy.claude.com/verify/a830d2f6543f1dc97cf510c8eb246174) · [Anthropic: AI Fluency Framework and Foundations](https://verify.skilljar.com/c/9gf2un6427s6) · [Anthropic: Building Effective Human-Agent Teams](https://academy.claude.com/verify/dfc0a08aa56b61fcf32258c119835203) · [Anthropic: AI Fluency for Builders](https://academy.claude.com/verify/a78aff1c18abffbfd7fe087ed523b2d3) · Oracle Cloud AI Foundations (1Z0-1122-25) · [Google Cloud: 47 Skill Badges](https://www.skills.google/public_profiles/51593f1b-e3d7-4e4d-bdea-9322678914bd) · Infosys Springboard AI/ML
+<!-- honors:end -->
 
 ## Contributions in 3D
 
