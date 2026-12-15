@@ -12,8 +12,6 @@
 
 </div>
 
-<sub><code>ORBIT 01</code></sub>
-
 ## About
 
 Final-year E&TC student (Honours in Data Science) in Pune, **CGPA 9.56**, rank 1 two years running. I build agentic AI systems, hybrid RAG pipelines and full-stack products, and most of what's below is deployed and live. Amazon ML Summer School 2026, selected from 1.34L+ applicants.
@@ -21,8 +19,6 @@ Final-year E&TC student (Honours in Data Science) in Pune, **CGPA 9.56**, rank 1
 <div align="center">
 <img src="blackhole.svg" alt="A Schwarzschild black hole ray-traced into ASCII inside a terminal, with a lensed accretion disk" width="100%"/>
 </div>
-
-<sub><code>ORBIT 02</code></sub>
 
 ## Experience
 
@@ -34,44 +30,6 @@ Final-year E&TC student (Honours in Data Science) in Pune, **CGPA 9.56**, rank 1
 | **AI/ML Intern, team lead of 5.** [ScoreSight](https://scoresight.streamlit.app), EPL outcome predictor, 97.2% accuracy, SHAP and MLflow. | Infosys Springboard | 2025 |
 | **Agentic AI Intern.** AgentBoard, a 4-agent advisory platform on LangGraph and CrewAI, board-ready insights in under 30 minutes. | Multiverz | 2025 |
 | **Developer Advocate.** Evaluated an AI-to-frontend agent over 100+ cases with adversarial prompt suites. | Kombai | 2026 |
-
-<sub><code>ORBIT 03</code></sub>
-
-## Open Source
-
-Fixes in scientific Python and AI tooling. Every count links to the pull requests.
-
-<!-- oss:start -->
-**28 merged** and **22 in review** across 23 upstream repositories. Updated daily from GitHub.
-
-| Repository | What it is | Merged | In review |
-|---|---|:-:|:-:|
-| [mpmath/mpmath](https://github.com/mpmath/mpmath) | Python library for arbitrary-precision floating-point arithmetic | [4](https://github.com/mpmath/mpmath/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Amerged) | · |
-| [chunkhound/chunkhound](https://github.com/chunkhound/chunkhound) | Enterprise-scale engineering research. | [3](https://github.com/chunkhound/chunkhound/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Amerged) | [1](https://github.com/chunkhound/chunkhound/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Aopen) |
-| [mesa/mesa](https://github.com/mesa/mesa) | Mesa is an open-source Python library for agent-based modeling,… | [3](https://github.com/mesa/mesa/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Amerged) | · |
-| [spedas/pyspedas](https://github.com/spedas/pyspedas) | Python-based Space Physics Environment Data Analysis Software | [3](https://github.com/spedas/pyspedas/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Amerged) | · |
-| [StingraySoftware/stingray](https://github.com/StingraySoftware/stingray) | Anything can happen in the next half hour (including spectral timing… | [3](https://github.com/StingraySoftware/stingray/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Amerged) | · |
-| [mesa/mesa-examples](https://github.com/mesa/mesa-examples) | User and showcase agent-based models developed using Mesa | [2](https://github.com/mesa/mesa-examples/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Amerged) | [3](https://github.com/mesa/mesa-examples/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Aopen) |
-| [PlasmaPy/PlasmaPy](https://github.com/PlasmaPy/PlasmaPy) | An open source Python package for plasma research and education | [2](https://github.com/PlasmaPy/PlasmaPy/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Amerged) | [1](https://github.com/PlasmaPy/PlasmaPy/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Aopen) |
-| [dipy/dipy](https://github.com/dipy/dipy) | DIPY is the paragon 3D/4D+ medical imaging library in Python. | [2](https://github.com/dipy/dipy/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Amerged) | · |
-| [pvlib/pvlib-python](https://github.com/pvlib/pvlib-python) | A set of documented functions for simulating the performance of… | [2](https://github.com/pvlib/pvlib-python/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Amerged) | · |
-| [StingraySoftware/HENDRICS](https://github.com/StingraySoftware/HENDRICS) | Shell scripts for spectral-timing analysis of X-ray astronomical data. | [2](https://github.com/StingraySoftware/HENDRICS/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Amerged) | · |
-| [Cantera/cantera](https://github.com/Cantera/cantera) | Chemical kinetics, thermodynamics, and transport tool suite | [1](https://github.com/Cantera/cantera/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Amerged) | · |
-| [scikit-hep/particle](https://github.com/scikit-hep/particle) | Package to deal with particles, the PDG particle data table, PDGIDs,… | [1](https://github.com/scikit-hep/particle/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Amerged) | · |
-| [accordproject/template-playground](https://github.com/accordproject/template-playground) | Web Playground for TemplateMark templates | · | [2](https://github.com/accordproject/template-playground/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Aopen) |
-| [lmmentel/mendeleev](https://github.com/lmmentel/mendeleev) | A python package for accessing various properties of elements, ions… | · | [2](https://github.com/lmmentel/mendeleev/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Aopen) |
-| [opencobra/cobrapy](https://github.com/opencobra/cobrapy) | COBRApy is a package for constraint-based modeling of metabolic… | · | [2](https://github.com/opencobra/cobrapy/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Aopen) |
-| [sciops-org/makim](https://github.com/sciops-org/makim) | Makim is inspired by tools like Make and Ansible, focusing on… | · | [2](https://github.com/sciops-org/makim/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Aopen) |
-| [sciops-org/sugar](https://github.com/sciops-org/sugar) | Simplify the usage of containers | · | [2](https://github.com/sciops-org/sugar/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Aopen) |
-| [spacepy/spacepy](https://github.com/spacepy/spacepy) | Space Science library for Python - contains superposed epoch… | · | [2](https://github.com/spacepy/spacepy/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Aopen) |
-| [herdrdev/herdr-app](https://github.com/herdrdev/herdr-app) | herdr desktop app | · | [1](https://github.com/herdrdev/herdr-app/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Aopen) |
-| [mesa/mesa-geo](https://github.com/mesa/mesa-geo) | GIS Extension for Mesa Agent-Based Modeling | · | [1](https://github.com/mesa/mesa-geo/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Aopen) |
-| [pyOpenSci/pyosMeta](https://github.com/pyOpenSci/pyosMeta) | A package that updates pyOpenSci contributor and package metadata on… | · | [1](https://github.com/pyOpenSci/pyosMeta/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Aopen) |
-| [scikit-bio/scikit-bio](https://github.com/scikit-bio/scikit-bio) | scikit-bio: a community-driven Python library for bioinformatics,… | · | [1](https://github.com/scikit-bio/scikit-bio/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Aopen) |
-| [wradlib/wradlib](https://github.com/wradlib/wradlib) | weather radar data processing - python package | · | [1](https://github.com/wradlib/wradlib/pulls?q=is%3Apr%20author%3Aprathameshfuke%20is%3Aopen) |
-<!-- oss:end -->
-
-<sub><code>ORBIT 04</code></sub>
 
 ## Projects
 
@@ -86,8 +44,6 @@ Fixes in scientific Python and AI tooling. Every count links to the pull request
 | **L-EXEC** | Execution-aware PyTorch loss for limit order books: Sharpe 1.87 vs 1.24 baseline. Paper in preparation. | [code](https://github.com/prathameshfuke/quantres) |
 | **GyanBit** | 8-bit STEM game console on RP2040 with a custom JS runtime in 264 KB RAM. Judges' Choice, HackSprint v7.0. | |
 
-<sub><code>ORBIT 05</code></sub>
-
 ## Stack
 
 | | |
@@ -99,8 +55,6 @@ Fixes in scientific Python and AI tooling. Every count links to the pull request
 | **Frontend** | TypeScript · React · Next.js · React Native · Tailwind |
 | **Cloud** | GCP (47 badges) · Vertex AI · Docker · Vercel · Linux |
 
-<sub><code>ORBIT 06</code></sub>
-
 ## Honors
 
 - Amazon ML Summer School 2026, selected from 1.34L+ applicants
@@ -110,8 +64,6 @@ Fixes in scientific Python and AI tooling. Every count links to the pull request
 - Anthropic: [Model Context Protocol](https://verify.skilljar.com/c/65opg2ksk5qv) · [AI Fluency](https://verify.skilljar.com/c/9gf2un6427s6) · [MCP advanced](https://academy.claude.com/verify/a830d2f6543f1dc97cf510c8eb246174) · [Human-agent teams](https://academy.claude.com/verify/dfc0a08aa56b61fcf32258c119835203)
 - Oracle Cloud AI Foundations · [Google Cloud, 47 badges](https://www.skills.google/public_profiles/51593f1b-e3d7-4e4d-bdea-9322678914bd) · [Infosys Springboard, 15 certifications](https://drive.google.com/drive/folders/1m69-YSqE7vyTFA5rc79EsYIw5WBF8sUU?usp=sharing)
 
-<sub><code>ORBIT 07</code></sub>
-
 ## Contributions in 3D
 
 <div align="center">
@@ -119,6 +71,108 @@ Fixes in scientific Python and AI tooling. Every count links to the pull request
 
 [![Streak](https://streak-stats.demolab.com?user=prathameshfuke&hide_border=true&border_radius=0&background=0D0D0D&stroke=262626&ring=FAFAFA&fire=FAFAFA&currStrNum=FAFAFA&sideNums=FAFAFA&currStrLabel=A3A3A3&sideLabels=A3A3A3&dates=737373)](https://git.io/streak-stats)
 </div>
+
+## Open Source
+
+I fix things in the scientific Python and AI tools I use: numerics, data handling, docs. Click a library to see its pull requests.
+
+<!-- oss:start -->
+**28 pull requests merged** into 10 upstream libraries, **22 more in review**. Synced from GitHub every day.
+
+<details><summary><b><a href="https://github.com/mesa/mesa">mesa</a></b> &nbsp;5 merged · 4 in review&nbsp; <sub>Mesa is an open-source Python library for agent-based modeling,…</sub></summary>
+
+- [Keep unhappy Schelling agents in place when the grid is full](https://github.com/mesa/mesa/pull/4286)
+- [Make models with meta-agents picklable](https://github.com/mesa/mesa/pull/4302)
+- [Make ContinuousState and Threshold handlers follow a deepcopy](https://github.com/mesa/mesa/pull/4307)
+- [Keep warehouse robots on the floor while driving](https://github.com/mesa/mesa-examples/pull/511) <sub>mesa-examples</sub>
+- [Drive warehouse robots to the loading dock before finishing a task](https://github.com/mesa/mesa-examples/pull/512) <sub>mesa-examples</sub>
+- [Fix two crashes in pathogen_outbreak at slider values the app allows](https://github.com/mesa/mesa-examples/pull/514) <sub>mesa-examples</sub> <sub><code>in review</code></sub>
+- [Pass the termites model's rng to Model instead of a fixed 42](https://github.com/mesa/mesa-examples/pull/515) <sub>mesa-examples</sub> <sub><code>in review</code></sub>
+- [Use the model's parameter names in the Hotelling app](https://github.com/mesa/mesa-examples/pull/516) <sub>mesa-examples</sub> <sub><code>in review</code></sub>
+- [Keep RasterLayer total_bounds and transform in agreement after to_crs](https://github.com/mesa/mesa-geo/pull/347) <sub>mesa-geo</sub> <sub><code>in review</code></sub>
+
+</details>
+<details><summary><b><a href="https://github.com/StingraySoftware/stingray">stingray</a></b> &nbsp;5 merged&nbsp; <sub>Anything can happen in the next half hour (including spectral timing…</sub></summary>
+
+- [Read one-element arrays back from NetCDF files as arrays](https://github.com/StingraySoftware/HENDRICS/pull/212) <sub>HENDRICS</sub>
+- [Respect the start value and the length of np.arange in memmapped_arange](https://github.com/StingraySoftware/HENDRICS/pull/214) <sub>HENDRICS</sub>
+- [Clip out-of-range slice bounds in Lightcurve.__getitem__](https://github.com/StingraySoftware/stingray/pull/1055)
+- [Handle negative and out-of-range integer indices in StingrayObject.__getitem__](https://github.com/StingraySoftware/stingray/pull/1057)
+- [Fix fold_events failing with a single event](https://github.com/StingraySoftware/stingray/pull/1060)
+
+</details>
+<details><summary><b><a href="https://github.com/mpmath/mpmath">mpmath</a></b> &nbsp;4 merged&nbsp; <sub>Python library for arbitrary-precision floating-point arithmetic</sub></summary>
+
+- [Fix AttributeError converting invalid complex strings](https://github.com/mpmath/mpmath/pull/1263)
+- [Add mpf.__rfloordiv__ and __rdivmod__](https://github.com/mpmath/mpmath/pull/1265)
+- [Raise ValueError from psi() at poles for order m &gt;= 1](https://github.com/mpmath/mpmath/pull/1271)
+- [Fix nzeros() near zeta zeros at higher precision](https://github.com/mpmath/mpmath/pull/1272)
+
+</details>
+<details><summary><b><a href="https://github.com/chunkhound/chunkhound">chunkhound</a></b> &nbsp;3 merged · 1 in review&nbsp; <sub>Enterprise-scale engineering research</sub></summary>
+
+- [fix(duckdb): count overflow blocks when measuring fragmentation](https://github.com/chunkhound/chunkhound/pull/590)
+- [fix(site): add hover tooltips to the nav GitHub and theme icons](https://github.com/chunkhound/chunkhound/pull/591)
+- [fix(native): explain a source-tree stub that shadows the installed wheel](https://github.com/chunkhound/chunkhound/pull/600)
+- [fix(indexing): replace chunks whose line range moved on incremental reindex (#412)](https://github.com/chunkhound/chunkhound/pull/629) <sub><code>in review</code></sub>
+
+</details>
+<details><summary><b><a href="https://github.com/spedas/pyspedas">pyspedas</a></b> &nbsp;3 merged&nbsp; <sub>Python-based Space Physics Environment Data Analysis Software</sub></summary>
+
+- [Fix deflag with multiple flags and method='linear'/'repeat'](https://github.com/spedas/pyspedas/pull/1599)
+- [Fix deflag on integer data with method='linear' or 'replace'](https://github.com/spedas/pyspedas/pull/1601)
+- [Fix NaN handling in smooth/tsmooth for numpy arrays](https://github.com/spedas/pyspedas/pull/1603)
+
+</details>
+<details><summary><b><a href="https://github.com/dipy/dipy">dipy</a></b> &nbsp;2 merged&nbsp; <sub>DIPY is the paragon 3D/4D+ medical imaging library in Python</sub></summary>
+
+- [DOC: Add documentation for the PAM5 file format](https://github.com/dipy/dipy/pull/3793)
+- [DOC: Add tutorial for saving and loading QuickBundles clustering results](https://github.com/dipy/dipy/pull/3800)
+
+</details>
+<details><summary><b><a href="https://github.com/PlasmaPy/PlasmaPy">PlasmaPy</a></b> &nbsp;2 merged · 1 in review&nbsp; <sub>An open source Python package for plasma research and education</sub></summary>
+
+- [Fix copy.copy for ParticleList](https://github.com/PlasmaPy/PlasmaPy/pull/3415)
+- [Use gammaln for the kappa distribution normalization](https://github.com/PlasmaPy/PlasmaPy/pull/3417)
+- [Fix Linear.curve_fit intercept uncertainty and list input](https://github.com/PlasmaPy/PlasmaPy/pull/3419) <sub><code>in review</code></sub>
+
+</details>
+<details><summary><b><a href="https://github.com/pvlib/pvlib-python">pvlib-python</a></b> &nbsp;2 merged&nbsp; <sub>A set of documented functions for simulating the performance of…</sub></summary>
+
+- [Return NaN from masking_angle_passias for NaN surface_tilt](https://github.com/pvlib/pvlib-python/pull/2977)
+- [Fix clearsky.haurwitz for integer and NaN zenith](https://github.com/pvlib/pvlib-python/pull/2978)
+
+</details>
+<details><summary><b><a href="https://github.com/Cantera/cantera">cantera</a></b> &nbsp;1 merged&nbsp; <sub>Chemical kinetics, thermodynamics, and transport tool suite</sub></summary>
+
+- [[ck2yaml] Handle an empty THERMO section](https://github.com/Cantera/cantera/pull/2220)
+
+</details>
+<details><summary><b><a href="https://github.com/scikit-hep/particle">particle</a></b> &nbsp;1 merged&nbsp; <sub>Package to deal with particles, the PDG particle data table, PDGIDs,…</sub></summary>
+
+- [fix: antiparticle flag of a(4)(1970)+ and pi(2)(1880)+](https://github.com/scikit-hep/particle/pull/837)
+
+</details>
+
+**In review**
+
+- [fix(design-v2): don't call the request/response types missing when model.cto has errors](https://github.com/accordproject/template-playground/pull/1183) <sub>accordproject/template-playground</sub>
+- [fix(design-v2): hide the open trigger() link for a message that was not sent](https://github.com/accordproject/template-playground/pull/1185) <sub>accordproject/template-playground</sub>
+- [fix: keep folded agents off the divider above them](https://github.com/herdrdev/herdr-app/pull/1842) <sub>herdrdev/herdr-app</sub>
+- [Return a float from interpolate_property](https://github.com/lmmentel/mendeleev/pull/291) <sub>lmmentel/mendeleev</sub>
+- [Format the radius into the fetch_ionic_radii error message](https://github.com/lmmentel/mendeleev/pull/293) <sub>lmmentel/mendeleev</sub>
+- [fix: return None from Metabolite.formula_weight for an unparsable formula](https://github.com/opencobra/cobrapy/pull/1512) <sub>opencobra/cobrapy</sub>
+- [fix: keep the objective direction in JSON and YAML models](https://github.com/opencobra/cobrapy/pull/1514) <sub>opencobra/cobrapy</sub>
+- [Do not hard-wrap long strings when exporting contributor YAML](https://github.com/pyOpenSci/pyosMeta/pull/429) <sub>pyOpenSci/pyosMeta</sub>
+- [BUG: keep the root in TreeNode.shear when no tip is retained](https://github.com/scikit-bio/scikit-bio/pull/2716) <sub>scikit-bio/scikit-bio</sub>
+- [fix: do not shell-quote arguments of scheduled tasks](https://github.com/sciops-org/makim/pull/244) <sub>sciops-org/makim</sub>
+- [fix: don't print 'command not found' for usage errors of existing tasks](https://github.com/sciops-org/makim/pull/246) <sub>sciops-org/makim</sub>
+- [fix: close and always remove the temp file in _execute_hooks](https://github.com/sciops-org/sugar/pull/216) <sub>sciops-org/sugar</sub>
+- [fix: flush stdout before os._exit so error messages are not lost](https://github.com/sciops-org/sugar/pull/218) <sub>sciops-org/sugar</sub>
+- [datamodel, pycdf: write scalar variables as NRV](https://github.com/spacepy/spacepy/pull/862) <sub>spacepy/spacepy</sub>
+- [pycdf.istp: validrange reports NaN values](https://github.com/spacepy/spacepy/pull/863) <sub>spacepy/spacepy</sub>
+- [FIX: cum_beam_block_frac no longer raises for all-NaN beams](https://github.com/wradlib/wradlib/pull/818) <sub>wradlib/wradlib</sub>
+<!-- oss:end -->
 
 ---
 
