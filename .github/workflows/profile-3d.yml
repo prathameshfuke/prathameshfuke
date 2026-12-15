@@ -1,8 +1,8 @@
-name: Refresh README and 3D contribution calendar
+name: Refresh open source PRs and 3D contribution calendar
 
 on:
   schedule:
-    - cron: "0 */6 * * *" # every 6 hours, so README edits on the portfolio show up the same day
+    - cron: "0 */6 * * *" # every 6 hours, so new and merged PRs show up the same day
   workflow_dispatch:
 
 permissions:
@@ -17,11 +17,11 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-      - name: Regenerate README sections from the live portfolio
-        run: node .github/readme.mjs
+      - name: Refresh the open source list
+        run: node .github/oss.mjs
       - name: Commit the generated images and README
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A profile-3d-contrib README.md
-          git diff --cached --quiet || (git commit -m "Refresh README and 3D contribution calendar" && git push)
+          git diff --cached --quiet || (git commit -m "Refresh open source PRs and 3D contribution calendar" && git push)
