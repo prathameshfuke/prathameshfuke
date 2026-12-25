@@ -86,7 +86,7 @@ Final-year E&TC student (Honours in Data Science) in Pune, **CGPA 9.56**, rank 1
 I fix things in the scientific Python and AI tools I use: numerics, data handling, docs. Click a library to see its pull requests.
 
 <!-- oss:start -->
-**28 pull requests merged** into 10 upstream libraries, **22 more in review**. Synced from GitHub every day.
+**30 pull requests merged** into 11 upstream libraries, **20 more in review**. Synced from GitHub every day.
 
 <details><summary><b><a href="https://github.com/mesa/mesa">mesa</a></b> &nbsp;5 merged · 4 in review&nbsp; <sub>Mesa is an open-source Python library for agent-based modeling,…</sub></summary>
 
@@ -139,6 +139,12 @@ I fix things in the scientific Python and AI tools I use: numerics, data handlin
 - [DOC: Add tutorial for saving and loading QuickBundles clustering results](https://github.com/dipy/dipy/pull/3800)
 
 </details>
+<details><summary><b><a href="https://github.com/lmmentel/mendeleev">mendeleev</a></b> &nbsp;2 merged&nbsp; <sub>A python package for accessing various properties of elements, ions…</sub></summary>
+
+- [Return a float from interpolate_property](https://github.com/lmmentel/mendeleev/pull/291)
+- [Format the radius into the fetch_ionic_radii error message](https://github.com/lmmentel/mendeleev/pull/293)
+
+</details>
 <details><summary><b><a href="https://github.com/PlasmaPy/PlasmaPy">PlasmaPy</a></b> &nbsp;2 merged · 1 in review&nbsp; <sub>An open source Python package for plasma research and education</sub></summary>
 
 - [Fix copy.copy for ParticleList](https://github.com/PlasmaPy/PlasmaPy/pull/3415)
@@ -168,8 +174,6 @@ I fix things in the scientific Python and AI tools I use: numerics, data handlin
 - [fix(design-v2): don't call the request/response types missing when model.cto has errors](https://github.com/accordproject/template-playground/pull/1183) <sub>accordproject/template-playground</sub>
 - [fix(design-v2): hide the open trigger() link for a message that was not sent](https://github.com/accordproject/template-playground/pull/1185) <sub>accordproject/template-playground</sub>
 - [fix: keep folded agents off the divider above them](https://github.com/herdrdev/herdr-app/pull/1842) <sub>herdrdev/herdr-app</sub>
-- [Return a float from interpolate_property](https://github.com/lmmentel/mendeleev/pull/291) <sub>lmmentel/mendeleev</sub>
-- [Format the radius into the fetch_ionic_radii error message](https://github.com/lmmentel/mendeleev/pull/293) <sub>lmmentel/mendeleev</sub>
 - [fix: return None from Metabolite.formula_weight for an unparsable formula](https://github.com/opencobra/cobrapy/pull/1512) <sub>opencobra/cobrapy</sub>
 - [fix: keep the objective direction in JSON and YAML models](https://github.com/opencobra/cobrapy/pull/1514) <sub>opencobra/cobrapy</sub>
 - [Do not hard-wrap long strings when exporting contributor YAML](https://github.com/pyOpenSci/pyosMeta/pull/429) <sub>pyOpenSci/pyosMeta</sub>
