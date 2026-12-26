@@ -92,18 +92,17 @@ Final-year E&TC student (Honours in Data Science) in Pune, **CGPA 9.56**, rank 1
 I fix things in the scientific Python and AI tools I use: numerics, data handling, docs. Click a library to see its pull requests.
 
 <!-- oss:start -->
-**30 pull requests merged** into 11 upstream libraries, **20 more in review**. Synced from GitHub every day.
+**32 pull requests merged** into 11 upstream libraries, **17 more in review**. Synced from GitHub every day.
 
-<details><summary><b><a href="https://github.com/mesa/mesa">mesa</a></b> &nbsp;5 merged · 4 in review&nbsp; <sub>Mesa is an open-source Python library for agent-based modeling,…</sub></summary>
+<details><summary><b><a href="https://github.com/mesa/mesa-examples">mesa-examples</a></b> &nbsp;7 merged · 1 in review&nbsp; <sub>User and showcase agent-based models developed using Mesa</sub></summary>
 
-- [Keep unhappy Schelling agents in place when the grid is full](https://github.com/mesa/mesa/pull/4286)
-- [Make models with meta-agents picklable](https://github.com/mesa/mesa/pull/4302)
-- [Make ContinuousState and Threshold handlers follow a deepcopy](https://github.com/mesa/mesa/pull/4307)
-- [Keep warehouse robots on the floor while driving](https://github.com/mesa/mesa-examples/pull/511) <sub>mesa-examples</sub>
-- [Drive warehouse robots to the loading dock before finishing a task](https://github.com/mesa/mesa-examples/pull/512) <sub>mesa-examples</sub>
-- [Fix two crashes in pathogen_outbreak at slider values the app allows](https://github.com/mesa/mesa-examples/pull/514) <sub>mesa-examples</sub> <sub><code>in review</code></sub>
-- [Pass the termites model's rng to Model instead of a fixed 42](https://github.com/mesa/mesa-examples/pull/515) <sub>mesa-examples</sub> <sub><code>in review</code></sub>
-- [Use the model's parameter names in the Hotelling app](https://github.com/mesa/mesa-examples/pull/516) <sub>mesa-examples</sub> <sub><code>in review</code></sub>
+- [Keep unhappy Schelling agents in place when the grid is full](https://github.com/mesa/mesa/pull/4286) <sub>mesa</sub>
+- [Make models with meta-agents picklable](https://github.com/mesa/mesa/pull/4302) <sub>mesa</sub>
+- [Make ContinuousState and Threshold handlers follow a deepcopy](https://github.com/mesa/mesa/pull/4307) <sub>mesa</sub>
+- [Keep warehouse robots on the floor while driving](https://github.com/mesa/mesa-examples/pull/511)
+- [Drive warehouse robots to the loading dock before finishing a task](https://github.com/mesa/mesa-examples/pull/512)
+- [Pass the termites model's rng to Model instead of a fixed 42](https://github.com/mesa/mesa-examples/pull/515)
+- [Use the model's parameter names in the Hotelling app](https://github.com/mesa/mesa-examples/pull/516)
 - [Keep RasterLayer total_bounds and transform in agreement after to_crs](https://github.com/mesa/mesa-geo/pull/347) <sub>mesa-geo</sub> <sub><code>in review</code></sub>
 
 </details>
