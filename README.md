@@ -1,7 +1,7 @@
 <img src="header.svg" alt="Prathamesh Fuke. AI engineer building LLM agents, RAG systems and full-stack products. Banner: Webb's Cosmic Cliffs, Carina Nebula." width="100%"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FAFAFA?style=flat-square&logo=netlify&logoColor=0D0D0D&labelColor=FAFAFA&color=FAFAFA)](https://prathameshfukeresume.netlify.app/portfolio)
-[![CV](https://img.shields.io/badge/CV-0D0D0D?style=flat-square&logo=readdotcv&logoColor=white)](https://prathameshfukeresume.netlify.app/cv.pdf)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FAFAFA?style=flat-square&logo=vercel&logoColor=0D0D0D&labelColor=FAFAFA&color=FAFAFA)](https://prathameshfuke.vercel.app/portfolio)
+[![CV](https://img.shields.io/badge/CV-0D0D0D?style=flat-square&logo=readdotcv&logoColor=white)](https://prathameshfuke.vercel.app/cv.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D0D0D?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/prathamesh-fuke-094642282)
 [![Email](https://img.shields.io/badge/Email-0D0D0D?style=flat-square&logo=icloud&logoColor=white)](mailto:prathameshfuke@icloud.com)
 [![Codeforces](https://img.shields.io/badge/Codeforces-Specialist-0D0D0D?style=flat-square&logo=codeforces&logoColor=white&labelColor=0D0D0D)](https://codeforces.com/profile/shuracodes)
