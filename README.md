@@ -92,7 +92,7 @@ Final-year E&TC student (Honours in Data Science) in Pune, **CGPA 9.56**, rank 1
 I fix things in the scientific Python and AI tools I use: numerics, data handling, docs. Click a library to see its pull requests.
 
 <!-- oss:start -->
-**32 pull requests merged** into 11 upstream libraries, **17 more in review**. Synced from GitHub every day.
+**33 pull requests merged** into 12 upstream libraries, **16 more in review**. Synced from GitHub every day.
 
 <details><summary><b><a href="https://github.com/mesa/mesa-examples">mesa-examples</a></b> &nbsp;7 merged · 1 in review&nbsp; <sub>User and showcase agent-based models developed using Mesa</sub></summary>
 
@@ -173,6 +173,11 @@ I fix things in the scientific Python and AI tools I use: numerics, data handlin
 - [fix: antiparticle flag of a(4)(1970)+ and pi(2)(1880)+](https://github.com/scikit-hep/particle/pull/837)
 
 </details>
+<details><summary><b><a href="https://github.com/wradlib/wradlib">wradlib</a></b> &nbsp;1 merged&nbsp; <sub>weather radar data processing - python package</sub></summary>
+
+- [FIX: cum_beam_block_frac no longer raises for all-NaN beams](https://github.com/wradlib/wradlib/pull/818)
+
+</details>
 
 **In review**
 
@@ -189,7 +194,6 @@ I fix things in the scientific Python and AI tools I use: numerics, data handlin
 - [fix: flush stdout before os._exit so error messages are not lost](https://github.com/sciops-org/sugar/pull/218) <sub>sciops-org/sugar</sub>
 - [datamodel, pycdf: write scalar variables as NRV](https://github.com/spacepy/spacepy/pull/862) <sub>spacepy/spacepy</sub>
 - [pycdf.istp: validrange reports NaN values](https://github.com/spacepy/spacepy/pull/863) <sub>spacepy/spacepy</sub>
-- [FIX: cum_beam_block_frac no longer raises for all-NaN beams](https://github.com/wradlib/wradlib/pull/818) <sub>wradlib/wradlib</sub>
 <!-- oss:end -->
 
 ---
