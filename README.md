@@ -92,7 +92,7 @@ Final-year E&TC student (Honours in Data Science) in Pune, **CGPA 9.56**, rank 1
 I fix bugs in scientific Python, machine learning and developer tools: numerics, data handling, UI and docs. Click a library to see its pull requests.
 
 <!-- oss:start -->
-**33 pull requests merged** into 12 upstream libraries, **16 more in review**. Synced from GitHub every day.
+**33 pull requests merged** into 12 upstream libraries, **27 more in review**. Synced from GitHub every day.
 
 <details><summary><b><a href="https://github.com/mesa/mesa-examples">mesa-examples</a></b> &nbsp;7 merged · 1 in review&nbsp; <sub>User and showcase agent-based models developed using Mesa</sub></summary>
 
@@ -123,12 +123,11 @@ I fix bugs in scientific Python, machine learning and developer tools: numerics,
 - [Fix nzeros() near zeta zeros at higher precision](https://github.com/mpmath/mpmath/pull/1272)
 
 </details>
-<details><summary><b><a href="https://github.com/chunkhound/chunkhound">chunkhound</a></b> &nbsp;3 merged · 1 in review&nbsp; <sub>Enterprise-scale engineering research</sub></summary>
+<details><summary><b><a href="https://github.com/chunkhound/chunkhound">chunkhound</a></b> &nbsp;3 merged&nbsp; <sub>Enterprise-scale engineering research</sub></summary>
 
 - [fix(duckdb): count overflow blocks when measuring fragmentation](https://github.com/chunkhound/chunkhound/pull/590)
 - [fix(site): add hover tooltips to the nav GitHub and theme icons](https://github.com/chunkhound/chunkhound/pull/591)
 - [fix(native): explain a source-tree stub that shadows the installed wheel](https://github.com/chunkhound/chunkhound/pull/600)
-- [fix(indexing): replace chunks whose line range moved on incremental reindex (#412)](https://github.com/chunkhound/chunkhound/pull/629) <sub><code>in review</code></sub>
 
 </details>
 <details><summary><b><a href="https://github.com/spedas/pyspedas">pyspedas</a></b> &nbsp;3 merged&nbsp; <sub>Python-based Space Physics Environment Data Analysis Software</sub></summary>
@@ -183,13 +182,25 @@ I fix bugs in scientific Python, machine learning and developer tools: numerics,
 
 - [fix(design-v2): don't call the request/response types missing when model.cto has errors](https://github.com/accordproject/template-playground/pull/1183) <sub>accordproject/template-playground</sub>
 - [fix(design-v2): hide the open trigger() link for a message that was not sent](https://github.com/accordproject/template-playground/pull/1185) <sub>accordproject/template-playground</sub>
+- [PyArrow: Read time, uuid and fixed columns from ORC files](https://github.com/apache/iceberg-python/pull/5401) <sub>apache/iceberg-python</sub>
+- [PyArrow: Read timestamps from ORC files in v3 tables](https://github.com/apache/iceberg-python/pull/5402) <sub>apache/iceberg-python</sub>
+- [Set nested matches in optax.tree.set](https://github.com/google-deepmind/optax/pull/2005) <sub>google-deepmind/optax</sub>
+- [Support unbatched arguments after the batch in micro_grad](https://github.com/google-deepmind/optax/pull/2006) <sub>google-deepmind/optax</sub>
+- [Accept None leaves in galore](https://github.com/google-deepmind/optax/pull/2007) <sub>google-deepmind/optax</sub>
+- [Show every method call in nnx.tabulate](https://github.com/google/flax/pull/5734) <sub>google/flax</sub>
+- [Fix nnx.Dict lookups of missing keys named like a method](https://github.com/google/flax/pull/5735) <sub>google/flax</sub>
+- [Don't modify LogicallyPartitioned when converting it to nnx metadata](https://github.com/google/flax/pull/5736) <sub>google/flax</sub>
 - [fix: keep folded agents off the divider above them](https://github.com/herdrdev/herdr-app/pull/1842) <sub>herdrdev/herdr-app</sub>
+- [fix(CodeBlock): a quote escaped with a backslash starts no shell string](https://github.com/meta/astryx/pull/15818) <sub>meta/astryx</sub>
+- [Do not send an undefined cancellation token as a request parameter](https://github.com/microsoft/vscode-languageserver-node/pull/2014) <sub>microsoft/vscode-languageserver-node</sub>
+- [Fire a notebook change event when cells are moved](https://github.com/microsoft/vscode-languageserver-node/pull/2015) <sub>microsoft/vscode-languageserver-node</sub>
 - [fix: return None from Metabolite.formula_weight for an unparsable formula](https://github.com/opencobra/cobrapy/pull/1512) <sub>opencobra/cobrapy</sub>
 - [fix: keep the objective direction in JSON and YAML models](https://github.com/opencobra/cobrapy/pull/1514) <sub>opencobra/cobrapy</sub>
 - [Do not hard-wrap long strings when exporting contributor YAML](https://github.com/pyOpenSci/pyosMeta/pull/429) <sub>pyOpenSci/pyosMeta</sub>
 - [BUG: keep the root in TreeNode.shear when no tip is retained](https://github.com/scikit-bio/scikit-bio/pull/2716) <sub>scikit-bio/scikit-bio</sub>
 - [fix: do not shell-quote arguments of scheduled tasks](https://github.com/sciops-org/makim/pull/244) <sub>sciops-org/makim</sub>
 - [fix: don't print 'command not found' for usage errors of existing tasks](https://github.com/sciops-org/makim/pull/246) <sub>sciops-org/makim</sub>
+- [ci: fix the linter and poetry install jobs](https://github.com/sciops-org/makim/pull/253) <sub>sciops-org/makim</sub>
 - [fix: close and always remove the temp file in _execute_hooks](https://github.com/sciops-org/sugar/pull/216) <sub>sciops-org/sugar</sub>
 - [fix: flush stdout before os._exit so error messages are not lost](https://github.com/sciops-org/sugar/pull/218) <sub>sciops-org/sugar</sub>
 - [datamodel, pycdf: write scalar variables as NRV](https://github.com/spacepy/spacepy/pull/862) <sub>spacepy/spacepy</sub>
