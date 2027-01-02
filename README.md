@@ -89,7 +89,7 @@ Final-year E&TC student (Honours in Data Science) in Pune, **CGPA 9.56**, rank 1
 
 ## Open Source
 
-I fix things in the scientific Python and AI tools I use: numerics, data handling, docs. Click a library to see its pull requests.
+I fix bugs in scientific Python, machine learning and developer tools: numerics, data handling, UI and docs. Click a library to see its pull requests.
 
 <!-- oss:start -->
 **33 pull requests merged** into 12 upstream libraries, **16 more in review**. Synced from GitHub every day.
